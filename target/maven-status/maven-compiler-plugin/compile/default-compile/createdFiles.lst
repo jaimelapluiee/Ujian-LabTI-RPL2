@@ -1,0 +1,9 @@
+com\mycompany\ujianrpl2\dao\TodoDAOImpl.class
+com\mycompany\ujianrpl2\dao\TodoDAO.class
+com\mycompany\ujianrpl2\ui\MainFrame.class
+com\mycompany\ujianrpl2\App.class
+com\mycompany\ujianrpl2\config\HibernateConfig.class
+com\mycompany\ujianrpl2\config\SpringConfig.class
+com\mycompany\ujianrpl2\entity\Todo$Prioritas.class
+com\mycompany\ujianrpl2\entity\Todo.class
+com\mycompany\ujianrpl2\service\TodoService.class
